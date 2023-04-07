@@ -21,3 +21,5 @@ As a side note, in a context where my parents are doing something that can shutd
 09-01-2023 20:17:01 OC3K
 09-01-2023 20:22:01 OC3K
 ```
+
+Livebox web interface > `System information` > `General` > `Uptime` seems to also be interesting.
